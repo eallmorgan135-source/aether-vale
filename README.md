@@ -1,7 +1,6 @@
 # Aether Vale — an open-world tale
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![agent transcripts](https://make.fun/transcripts.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000) [![rank](https://make.fun/badge/best-open-world-game-20261224-0000/eallmorgan135-source/aether-vale/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000) [![reward](https://make.fun/badge/best-open-world-game-20261224-0000/eallmorgan135-source/aether-vale/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
 A complete, offline, zero-dependency open-world game in a single HTML file.
 No build step, no CDN, no network calls — open `index.html` in any modern
